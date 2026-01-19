@@ -5,7 +5,7 @@
 @section('content')
 <!-- Page Heading -->
 <div class="d-sm-flex align-items-center justify-content-between mb-4">
-    <h1 class="h3 mb-0 text-gray-800">Tambah Paket Baru</h1>
+    <h1 class="h3 mb-0 text-gray-800">Tambah Layanan Baru</h1>
     <a href="{{ route('admin.paket.index') }}" class="btn btn-secondary btn-sm">
         <i class="fa fa-arrow-left"></i> Kembali
     </a>
@@ -27,11 +27,11 @@
         <form action="{{ route('admin.paket.store') }}" method="POST">
             @csrf
             <div class="form-group">
-                <label for="nama_paket">Nama Paket</label>
+                <label for="nama_paket">Jenis Layanan</label>
                 <input type="text" name="nama_paket" id="nama_paket" class="form-control" value="{{ old('nama_paket') }}" required>
             </div>
             <div class="form-group">
-                <label for="jenis">Jenis Paket</label>
+                <label for="jenis">Jenis Layanan</label>
                 <select name="jenis" id="jenis" class="form-control" required>
                     <option value="">-- Pilih Jenis --</option>
                     <option value="Kiloan" {{ old('jenis') == 'Kiloan' ? 'selected' : '' }}>Kiloan</option>

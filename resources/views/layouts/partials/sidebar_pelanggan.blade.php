@@ -1,11 +1,11 @@
 <!-- Sidebar -->
-<ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+<ul class="navbar-nav bg-gradient-dark sidebar sidebar-dark accordion" id="accordionSidebar">
 
     <!-- Sidebar - Brand -->
     <a class="sidebar-brand d-flex align-items-center justify-content-center" href="{{ route('pelanggan.dashboard') }}">
         <div class="sidebar-brand-icon">
              @if ($pengaturan && $pengaturan->logo)
-                <img src="{{ asset('storage/' . $pengaturan->logo) }}" alt="Logo" style="height: 40px; border-radius: 50%;">
+                <img src="{{ asset('assets/img/image.png') }}" alt="Logo" style="height: 60px; border-radius: 50%;">
             @else
                 <i class="fas fa-tshirt"></i>
             @endif
@@ -20,7 +20,7 @@
     <li class="nav-item {{ request()->routeIs('pelanggan.dashboard') ? 'active' : '' }}">
         <a class="nav-link" href="{{ route('pelanggan.dashboard') }}">
             <i class="fas fa-fw fa-tachometer-alt"></i>
-            <span>Dasbor</span></a>
+            <span>Dasboard</span></a>
     </li>
 
     <!-- Divider -->
@@ -28,7 +28,7 @@
 
     <!-- Heading -->
     <div class="sidebar-heading">
-        Menu Utama
+        Halaman Utama
     </div>
 
     <!-- Nav Item - Buat Pesanan Baru -->

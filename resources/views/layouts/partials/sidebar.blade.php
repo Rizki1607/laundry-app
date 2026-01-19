@@ -1,11 +1,11 @@
 <!-- Sidebar -->
-<ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+<ul class="navbar-nav bg-gradient-dark sidebar sidebar-dark accordion" id="accordionSidebar">
 
     <!-- Sidebar - Brand -->
     <a class="sidebar-brand d-flex align-items-center justify-content-center" href="{{ route('admin.pengaturan.edit') }}">
         <div class="sidebar-brand-icon">
             @if ($pengaturan && $pengaturan->logo)
-                <img src="{{ asset('storage/' . $pengaturan->logo) }}" alt="Logo" style="height: 40px; border-radius: 50%;">
+               <img src="{{ asset('assets/img/image.png') }}" alt="Logo" style="height: 60px; border-radius: 50%;">
             @else
                 <i class="fas fa-laugh-wink"></i>
             @endif
@@ -42,19 +42,19 @@
     <li class="nav-item {{ request()->routeIs('admin.paket.*') ? 'active' : '' }}">
         <a class="nav-link" href="{{ route('admin.paket.index') }}">
             <i class="fas fa-fw fa-box"></i>
-            <span>Paket Laundry</span></a>
+            <span>layanan</span></a>
     </li>
     <!--Nav Item Diskon -->
     <li class="nav-item {{ request()->routeIs('admin.diskon.*') ? 'active' : '' }}">
         <a class="nav-link" href="{{ route('admin.diskon.index') }}">
             <i class="fas fa-fw fa-percent"></i>
-            <span>Manajemen Diskon</span></a>
+            <span>Diskon</span></a>
     </li>
     <!-- Nav Item - Pelanggan -->
     <li class="nav-item {{ request()->routeIs('admin.pelanggan.*') ? 'active' : '' }}">
         <a class="nav-link" href="{{ route('admin.pelanggan.index') }}">
             <i class="fas fa-fw fa-users"></i>
-            <span>Data Pelanggan</span></a>
+            <span>Pelanggan</span></a>
     </li>
 
     <!-- Divider -->
@@ -76,20 +76,20 @@
     <hr class="sidebar-divider">
 
     <!-- Heading -->
-    <div class="sidebar-heading">
+    {{-- <div class="sidebar-heading">
         Pengaturan
-    </div>
+    </div> --}}
 
     <!-- Nav Item - Profil Laundry -->
-    <li class="nav-item {{ request()->routeIs('admin.pengaturan.*') ? 'active' : '' }}">
+    {{-- <li class="nav-item {{ request()->routeIs('admin.pengaturan.*') ? 'active' : '' }}">
         <a class="nav-link" href="{{ route('admin.pengaturan.edit') }}">
             <i class="fas fa-fw fa-store"></i>
             <span>Profil Laundry</span>
         </a>
-    </li>
+    </li> --}}
 
     <!-- Divider -->
-    <hr class="sidebar-divider d-none d-md-block">
+    {{-- <hr class="sidebar-divider d-none d-md-block"> --}}
 
     <!-- Sidebar Toggler (Sidebar) -->
     <div class="text-center d-none d-md-inline">

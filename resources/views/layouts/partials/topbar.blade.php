@@ -18,7 +18,7 @@
                     
                     {{-- Logika untuk menampilkan foto profil atau inisial --}}
                     @if (Auth::user()->foto_profil)
-                        <img class="img-profile rounded-circle" src="{{ asset('storage/' . Auth::user()->foto_profil) }}" alt="Foto Profil" style="width: 40px; height: 40px; object-fit: cover;">
+                        <img src="{{ asset('assets/img/image.png') }}" alt="Logo" style="height: 40px; border-radius: 50%;">
                     @else
                         @php
                             $nameParts = explode(' ', Auth::user()->name);

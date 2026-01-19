@@ -5,7 +5,7 @@
 @section('content')
 <!-- Page Heading -->
 <div class="d-sm-flex align-items-center justify-content-between mb-4">
-    <h1 class="h3 mb-0 text-gray-800">Edit Paket: {{ $paket->nama_paket }}</h1>
+    <h1 class="h3 mb-0 text-gray-800">Edit Jenis Layanan: {{ $paket->nama_paket }}</h1>
     <a href="{{ route('admin.paket.index') }}" class="btn btn-secondary btn-sm">
         <i class="fa fa-arrow-left"></i> Kembali
     </a>
@@ -28,7 +28,7 @@
             @csrf
             @method('PUT')
             <div class="form-group">
-                <label for="nama_paket">Nama Paket</label>
+                <label for="nama_paket">Nama Layanan</label>
                 <input type="text" name="nama_paket" id="nama_paket" class="form-control" value="{{ old('nama_paket', $paket->nama_paket) }}" required>
             </div>
             <div class="form-group">

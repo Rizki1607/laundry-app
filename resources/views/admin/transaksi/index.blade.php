@@ -5,7 +5,7 @@
 @section('content')
 <!-- Page Heading -->
 <div class="d-sm-flex align-items-center justify-content-between mb-4">
-    <h1 class="h3 mb-0 text-gray-800">Manajemen Transaksi</h1>
+    <h1 class="h3 mb-0 text-gray-800">Data Transaksi</h1>
 </div>
 
 <!-- Filter and Search Form -->
@@ -13,7 +13,7 @@
     <div class="card-body">
         <form action="{{ route('admin.transaksi.index') }}" method="GET" class="form-inline">
             <div class="form-group mr-3 mb-2">
-                <input type="text" name="search" class="form-control" placeholder="Cari Kode/Nama..." value="{{ request('search') }}">
+                
             </div>
             <div class="form-group mr-3 mb-2">
                 <select name="status" class="form-control">
